@@ -1,0 +1,50 @@
+{
+  "total_contracts": 5,
+  "contracts": [
+    {
+      "id": 0,
+      "title": "NDA Agreement",
+      "full_text": "CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT. This Confidentiality and Non-Disclosure Agreement (this 'Agreement'), effective as of the date of execution below (the 'Effective Date'), is made and entered into by and between [Company Name] ('Disclosing Party') and [Other Party] ('Receiving Party'). WHEREAS, the Disclosing Party possesses certain confidential information; and WHEREAS, the parties wish to protect such information' NOW, THEREFORE, in consideration of the mutual covenants and agreements contained herein, the parties agree as follows: 1. Confidential Information. 'Confidential Information' means any information disclosed by the Disclosing Party to the Receiving Party in any form. The Receiving Party agrees that all Confidential Information shall be kept strictly confidential.",
+      "chunks": [
+        "CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT. This Confidentiality and Non-Disclosure Agreement (this 'Agreement'), effective as of the date of execution below (the 'Effective Date'), is made and entered into by and between [Company Name] ('Disclosing Party') and [Other Party] ('Receiving Party'). WHEREAS, the Disclosing Party possesses certain confidential information; and WHEREAS, the parties wish to protect such information' NOW, THEREFORE, in consideration of the mutual covenants and agreements contained herein, the parties agree as follows: 1. Confidential Information. 'Confidential Information' means any information disclosed by the Disclosing Party to the Receiving Party in any form. The Receiving Party agrees that all Confidential Information shall be kept strictly confidential."
+      ],
+      "qa_pairs": []
+    },
+    {
+      "id": 1,
+      "title": "Service Agreement",
+      "full_text": "SERVICE AGREEMENT. This Service Agreement ('Agreement') is made as of [DATE] ('Effective Date'), between [SERVICE PROVIDER] ('Provider') and [CLIENT] ('Client'). SERVICES: Provider agrees to provide the following services: (a) consulting and advisory services; (b) implementation support; (c) training and documentation; (d) ongoing support and maintenance. PAYMENT TERMS: Client shall pay Provider according to the following terms: Monthly fees of $[AMOUNT]; Invoices due within 30 days; Late payments subject to 1.5% monthly interest. TERM: This Agreement shall commence on the Effective Date and continue for an initial term of one (1) year, renewable annually.",
+      "chunks": [
+        "SERVICE AGREEMENT. This Service Agreement ('Agreement') is made as of [DATE] ('Effective Date'), between [SERVICE PROVIDER] ('Provider') and [CLIENT] ('Client'). SERVICES: Provider agrees to provide the following services: (a) consulting and advisory services; (b) implementation support; (c) training and documentation; (d) ongoing support and maintenance. PAYMENT TERMS: Client shall pay Provider according to the following terms: Monthly fees of $[AMOUNT]; Invoices due within 30 days; Late payments subject to 1.5% monthly interest. TERM: This Agreement shall commence on the Effective Date and continue for an initial term of one (1) year, renewable annually."
+      ],
+      "qa_pairs": []
+    },
+    {
+      "id": 2,
+      "title": "Employment Agreement",
+      "full_text": "EMPLOYMENT AGREEMENT. This Employment Agreement ('Agreement') is entered into as of [DATE] between [COMPANY] ('Employer') and [EMPLOYEE] ('Employee'). POSITION: Employee is hired for the position of [POSITION]. COMPENSATION: Annual salary of $[AMOUNT], payable in [FREQUENCY]. BENEFITS: Employee shall be entitled to: health insurance, retirement plan, paid time off, and other standard benefits. TERM: At-will employment, subject to termination at any time by either party. CONFIDENTIALITY: Employee acknowledges receipt of the Company Confidentiality Agreement and agrees to maintain strict confidence of all company proprietary information.",
+      "chunks": [
+        "EMPLOYMENT AGREEMENT. This Employment Agreement ('Agreement') is entered into as of [DATE] between [COMPANY] ('Employer') and [EMPLOYEE] ('Employee'). POSITION: Employee is hired for the position of [POSITION]. COMPENSATION: Annual salary of $[AMOUNT], payable in [FREQUENCY]. BENEFITS: Employee shall be entitled to: health insurance, retirement plan, paid time off, and other standard benefits. TERM: At-will employment, subject to termination at any time by either party. CONFIDENTIALITY: Employee acknowledges receipt of the Company Confidentiality Agreement and agrees to maintain strict confidence of all company proprietary information."
+      ],
+      "qa_pairs": []
+    },
+    {
+      "id": 3,
+      "title": "Purchase Agreement",
+      "full_text": "PURCHASE AGREEMENT. This Purchase Agreement ('Agreement') is made between [SELLER] ('Seller') and [BUYER] ('Buyer'). GOODS: Seller agrees to sell to Buyer the following goods: [DESCRIPTION]. PRICE: Purchase price of $[AMOUNT], due in full prior to delivery. DELIVERY: Seller shall deliver the goods within [X] days of receipt of payment. WARRANTY: Seller warrants that all goods are new, unused, and free from defects. PAYMENT TERMS: Payment must be received before delivery. Late payments will result in cancellation of the purchase.",
+      "chunks": [
+        "PURCHASE AGREEMENT. This Purchase Agreement ('Agreement') is made between [SELLER] ('Seller') and [BUYER] ('Buyer'). GOODS: Seller agrees to sell to Buyer the following goods: [DESCRIPTION]. PRICE: Purchase price of $[AMOUNT], due in full prior to delivery. DELIVERY: Seller shall deliver the goods within [X] days of receipt of payment. WARRANTY: Seller warrants that all goods are new, unused, and free from defects. PAYMENT TERMS: Payment must be received before delivery. Late payments will result in cancellation of the purchase."
+      ],
+      "qa_pairs": []
+    },
+    {
+      "id": 4,
+      "title": "IP License Agreement",
+      "full_text": "INTELLECTUAL PROPERTY LICENSE AGREEMENT. This IP License Agreement ('Agreement') is between [LICENSOR] ('Licensor') and [LICENSEE] ('Licensee'). GRANT OF LICENSE: Licensor grants Licensee a limited, non-exclusive, non-transferable license to use the intellectual property described herein. RESTRICTIONS: Licensee shall not: (a) sublicense the IP; (b) reverse engineer the IP; (c) use the IP for competitive purposes. DURATION: This license is granted for [TERM] years from the Effective Date. ROYALTIES: Licensee shall pay Licensor [X]% of net revenue derived from the use of the licensed IP.",
+      "chunks": [
+        "INTELLECTUAL PROPERTY LICENSE AGREEMENT. This IP License Agreement ('Agreement') is between [LICENSOR] ('Licensor') and [LICENSEE] ('Licensee'). GRANT OF LICENSE: Licensor grants Licensee a limited, non-exclusive, non-transferable license to use the intellectual property described herein. RESTRICTIONS: Licensee shall not: (a) sublicense the IP; (b) reverse engineer the IP; (c) use the IP for competitive purposes. DURATION: This license is granted for [TERM] years from the Effective Date. ROYALTIES: Licensee shall pay Licensor [X]% of net revenue derived from the use of the licensed IP."
+      ],
+      "qa_pairs": []
+    }
+  ]
+}

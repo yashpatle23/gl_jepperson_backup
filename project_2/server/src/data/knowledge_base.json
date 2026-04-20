@@ -1,0 +1,50 @@
+[
+  {
+    "keyword": "rent",
+    "aliases": ["lease", "office rent", "rent paid"],
+    "gl_code": "6200",
+    "account": "Rent Expense",
+    "rule": "Rent payments are recorded as operating expense and credited to bank or cash.",
+    "narration": "Being office rent paid via bank transfer."
+  },
+  {
+    "keyword": "salary",
+    "aliases": ["payroll", "wages", "salary paid", "salary credited to employees"],
+    "gl_code": "6300",
+    "account": "Salary Expense",
+    "rule": "Salary payments are employee expenses and usually paid through bank.",
+    "narration": "Being salary paid to employees through bank."
+  },
+  {
+    "keyword": "legal",
+    "aliases": ["settlement", "lawyer", "attorney", "legal settlement"],
+    "gl_code": "6100",
+    "account": "Legal Expense",
+    "rule": "Legal settlement and counsel costs are treated as legal expense.",
+    "narration": "Being legal settlement expense paid through bank."
+  },
+  {
+    "keyword": "utilities",
+    "aliases": ["electricity", "water", "internet", "utility bill"],
+    "gl_code": "6500",
+    "account": "Utilities Expense",
+    "rule": "Electricity, water, and internet bills are utilities expense.",
+    "narration": "Being utilities expense paid through bank."
+  },
+  {
+    "keyword": "revenue",
+    "aliases": ["received", "receipt", "customer payment", "invoice payment", "invoice receipt", "neft credit", "bank credit", "payment received", "credit from customer", "customer invoice payment"],
+    "gl_code": "4000",
+    "account": "Revenue",
+    "rule": "Client receipts are recorded by debiting bank and crediting revenue.",
+    "narration": "Being amount received from client and recognized as revenue."
+  },
+  {
+    "keyword": "bank",
+    "aliases": ["neft", "transfer", "bank transfer", "bank account"],
+    "gl_code": "1000",
+    "account": "Bank",
+    "rule": "Bank account captures cash inflow and outflow from payments.",
+    "narration": "Being transaction settled through bank account."
+  }
+]

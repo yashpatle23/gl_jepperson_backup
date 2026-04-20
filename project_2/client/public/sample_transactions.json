@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Paid office rent ₹20,000 via bank transfer",
+    "amount": 20000,
+    "type": "expense",
+    "category": "Rent",
+    "gl_code": "6200",
+    "entry": "Dr 6200 – Rent Expense 20,000 / Cr 1000 – Bank 20,000"
+  },
+  {
+    "text": "Salary credited ₹50,000",
+    "amount": 50000,
+    "type": "expense",
+    "category": "Salary",
+    "gl_code": "6300",
+    "entry": "Dr 6300 – Salary Expense 50,000 / Cr 1000 – Bank 50,000"
+  },
+  {
+    "text": "Paid legal settlement ₹1,00,000",
+    "amount": 100000,
+    "type": "expense",
+    "category": "Legal",
+    "gl_code": "6100",
+    "entry": "Dr 6100 – Legal Expense 100,000 / Cr 1000 – Bank 100,000"
+  },
+  {
+    "text": "Received payment from client ₹75,000",
+    "amount": 75000,
+    "type": "revenue",
+    "category": "Revenue",
+    "gl_code": "4000",
+    "entry": "Dr 1000 – Bank 75,000 / Cr 4000 – Revenue 75,000"
+  },
+  {
+    "text": "Paid electricity bill ₹5,000",
+    "amount": 5000,
+    "type": "expense",
+    "category": "Utilities",
+    "gl_code": "6500",
+    "entry": "Dr 6500 – Utilities Expense 5,000 / Cr 1000 – Bank 5,000"
+  }
+]

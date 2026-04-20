@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isaacus Legal Search Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="hero">
+            <div class="hero-topline">
+                <p class="eyebrow">Isaacus x CUAD</p>
+                <div class="hero-badges">
+                    <span>Semantic retrieval</span>
+                    <span>Legal contracts</span>
+                    <span>Server-side API key</span>
+                </div>
+            </div>
+            <div class="hero-grid">
+                <div>
+                    <h1>Legal Semantic Search Demo</h1>
+                    <p class="hero-copy">Search across embedded contract samples using Kanon 2 Embedder. The browser talks to a local Node server, and the Isaacus API key stays server-side.</p>
+                </div>
+                <div class="hero-note">
+                    <span class="hero-note-label">Demo flow</span>
+                    <strong>Question → embedding → ranking → full contract review</strong>
+                    <p>Built to show how legal meaning can be retrieved without exact keyword overlap.</p>
+                </div>
+            </div>
+        </header>
+
+        <section class="panel explainer-panel">
+            <div class="panel-head">
+                <h2>What This App Does</h2>
+            </div>
+            <div class="explainer-grid">
+                <p>This application demonstrates legal semantic search. Contract text is embedded with the Isaacus Kanon 2 Embedder, user questions are embedded the same way, and the system retrieves the most meaningfully related clauses instead of relying on exact keyword matches.</p>
+                <p>In practical terms, you can ask questions about payment terms, confidentiality, termination, warranties, or intellectual property, and the app ranks the contract sections that are most relevant. Click any search result to open the full contract text in the preview panel.</p>
+            </div>
+        </section>
+
+        <main class="layout">
+            <section class="panel search-panel">
+                <div class="panel-head">
+                    <h2>Ask a Legal Query</h2>
+                    <p>Try a clause-oriented question like payment, termination, confidentiality, or IP rights.</p>
+                </div>
+
+                <form id="search-form" class="search-form">
+                    <textarea id="query-input" rows="4" placeholder="What are the parties' confidentiality obligations?"></textarea>
+                    <div class="actions">
+                        <button type="submit">Run Search</button>
+                        <button type="button" id="sample-query">Use Sample Query</button>
+                    </div>
+                </form>
+
+                <div class="query-ideas">
+                    <p>Suggested queries</p>
+                    <div id="query-pills" class="query-pills"></div>
+                </div>
+                <div id="status" class="status"></div>
+                <div id="results" class="results"></div>
+            </section>
+
+            <aside class="panel contracts-panel">
+                <div class="panel-head">
+                    <h2>Indexed Contracts</h2>
+                    <p>The server pre-embeds these documents when it starts.</p>
+                </div>
+                <div id="contracts" class="contracts"></div>
+            </aside>
+
+            <aside class="panel preview-panel">
+                <div class="panel-head">
+                    <h2>Contract Preview</h2>
+                    <p>Click a search result to inspect the full matching document.</p>
+                </div>
+                <div id="preview-empty" class="preview-empty">No contract selected yet. Run a search and select a result.</div>
+                <article id="preview-card" class="preview-card hidden">
+                    <div class="preview-meta">
+                        <h3 id="preview-title"></h3>
+                        <span id="preview-score"></span>
+                    </div>
+                    <pre id="preview-text" class="preview-text"></pre>
+                </article>
+            </aside>
+        </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

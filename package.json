@@ -1,0 +1,12 @@
+{
+  "name": "ai-rag-cuad-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo:web": "node web-demo-server.js"
+  },
+  "dependencies": {
+    "isaacus": "^1.0.0"
+  }
+}
